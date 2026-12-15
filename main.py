@@ -1,4 +1,7 @@
-"""Entry for make.fun bounty u-anhtan7d123-one-line-real-pain-deploying-on-a-friday-437e15b5."""
+"""Entry for make.fun bounty u-anhtan7d123-one-line-real-pain-deploying-on-a-friday-437e15b5.
+
+Writes the one-liner entry to entry.txt in the output directory.
+"""
 import os
 from pathlib import Path
 
